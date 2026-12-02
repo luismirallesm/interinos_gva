@@ -224,6 +224,15 @@
    "no_ha_participado": 20,
    "tipo": "diario",
    "total": 5896
+  },
+  "2026-12-01": {
+   "adjudicado": 85,
+   "desactivado": 2681,
+   "ha_participado": 1563,
+   "no_adjudicado": 1501,
+   "no_ha_participado": 19,
+   "tipo": "diario",
+   "total": 5849
   }
  }
 }
